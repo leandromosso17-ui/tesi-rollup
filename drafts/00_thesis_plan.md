@@ -48,6 +48,15 @@ needs to see, by when. If he says no, the plan below still gets you a full draft
 | 8 | Conclusion | Answers, limits, further research | 3 |
 | – | References, appendices | Interview list (anonymised), guides, coding scheme, Bending Spoons organic/acquired calc | – |
 
+**Precedents chapter (decided by Leandro, 30 Nov 2026; position in the structure TBD).** Three historical serial
+acquirers as benchmarks for AI roll-ups:
+- **Constellation Software** (software; Mark Leonard's president's letters, hold-forever, hurdle rates, decentralisation).
+- **TransDigm** (industrial/aerospace parts; leverage, pricing power, financial roll-up).
+- **Acrisure** (services/insurance brokerage; hundreds of agency acquisitions, then heavy tech/AI investment; closest precedent).
+Trigger: Ziperski (Jul 2024) names these three as the case studies driving VC FOMO around roll-ups. For each: how value
+was created, how it was financed, how investors got liquidity, and what transfers (or not) to AI-enabled services roll-ups.
+Related precedents already in the plan: 1990s roll-up IPOs (Brown et al. 2005), FBA aggregators (Thrasio), Bending Spoons.
+
 Practical output worth aiming for: a **one-page "VC-backability test"** for acquisition-led models (Ch. 7). That is
 what makes the thesis useful to the investors you interview — and a reason for them to say yes.
 
