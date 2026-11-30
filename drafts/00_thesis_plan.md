@@ -55,6 +55,8 @@ acquirers as benchmarks for AI roll-ups:
 - **Acrisure** (services/insurance brokerage; hundreds of agency acquisitions, then heavy tech/AI investment; closest precedent).
 Trigger: Ziperski (Jul 2024) names these three as the case studies driving VC FOMO around roll-ups. For each: how value
 was created, how it was financed, how investors got liquidity, and what transfers (or not) to AI-enabled services roll-ups.
+Dataset of pre-AI VC-backed roll-ups (2020-21): Euclid Ventures, "The AI-First Roll-Up" (Sep 2024), ~3-page table —
+https://insights.euclid.vc/p/the-ai-first-roll-up
 Related precedents already in the plan: 1990s roll-up IPOs (Brown et al. 2005), FBA aggregators (Thrasio), Bending Spoons.
 
 Practical output worth aiming for: a **one-page "VC-backability test"** for acquisition-led models (Ch. 7). That is

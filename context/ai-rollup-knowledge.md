@@ -66,3 +66,14 @@ Secondary source; cite the F-1 for numbers where possible.
 - Red flags: material weaknesses in controls (worsened by acquisition pace), app-store dependency, no long-term contracts, foreign private issuer.
 - Author labels it "conglomerate? holding company?", compares to Teledyne/Capital Cities/Constellation/Berkshire; values as sum of parts.
 - No dividends or distributions mentioned: cash is reinvested; investor liquidity = private round step-ups + IPO.
+
+## Euclid Ventures – "The AI-First Roll-Up" (Sep 2024) — KEY SOURCE FOR PRE-AI VC-BACKED ROLL-UPS
+https://insights.euclid.vc/p/the-ai-first-roll-up (Notion: News & Reading, stance Against)
+- Contains a ~3-page table of VC-backed roll-ups / acquisition platforms / hybrid software-M&A strategies since 2020-2021 (pre-AI). Use as the dataset for the precedents chapter (VC-backed roll-ups before AI) — not yet extracted.
+- Stance: sceptical of VC-backed consolidators ("success requires building two separate industry-leading enterprises under one roof: an AI-driven software company and an operating company"); bullish on software/"synthetic roll-ups". Includes a Metropolis case study.
+
+## Amazon FBA aggregators (precedent: VC/debt-backed roll-up that failed) — checked 30 Nov 2026
+- ~$16bn raised across ~89 aggregators, much of it debt (~4:1 debt/equity per secondary sources). Marketplace Pulse is the anchor source.
+- Backers: Perch (SoftBank VF2, Spark, Victory Park, Apollo); Heyday (General Catalyst, Raine); Razor (L Catterton, 468, BlackRock, Fasanara, Victory Park, Upper90, Presight); Berlin Brands Group (Bain Capital $700m).
+- Outcomes: Thrasio Chapter 11 Feb 2024; BBG control to HPS (credit fund) Mar 2024; SellerX restructuring; Heyday+Branded -> Essor (Sep 2024); Razor bought Perch (Mar 2024, $1.7bn EV, ~$400m debt), merged with Infinite Commerce (2025) aiming to "reignite growth in 2026".
+- Causes: leverage at peak demand; integration underestimated; assets were Amazon ranking positions, not brands.
