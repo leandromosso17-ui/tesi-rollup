@@ -92,3 +92,16 @@ Archive: https://sahilpatwa.substack.com/archive. Advocacy source (Tenet invests
 ## Nordic serial acquirers (precedent, noted 3 Dec 2026 — from text pasted by Leandro, NOT yet verified)
 - Listed compounders: Lifco, Addtech, Indutrade, Lagercrantz; Constellation-style software: Vitec, Topicus. Template: decentralised, permanent ownership, buying small at modest multiples.
 - Claim: a Stockholm School of Economics thesis found that over 2012–2022 only one stock in its serial-acquirer peer group underperformed the OMX All-Share. Find and read the SSE thesis before citing (author, year, sample).
+
+## YC – "Playbook for AI-native services companies" (video, Charlie Warren, YC; transcript pasted by Leandro 3 Dec 2026; URL/date to add)
+KEY: YC explicitly argues AGAINST buying your way in -> strongest practitioner source for the "build vs buy" question (contra roll-ups).
+- AI-native services: provide the outcome, not a copilot; markets in the trillions (tax, audit, insurance, law, mortgages, parts of healthcare/logistics).
+- Market traits: (1) low trust = work already outsourced, you displace a vendor, no behaviour change; (2) low judgment at task level (most steps automatable, humans in a few places); (3) high intelligence threshold (work hard enough to need models + humans); (4) regulation can be good (accountability = moat). Example: Panacea (FDA regulatory services).
+- "Sam Altman test": as models improve, does your service get stronger or does the model commoditise you? Avoid equipment/on-site labour (no software margin math).
+- Honesty check: are humans there because work needs judgment, or to paper over product gaps?
+- Founders: domain fluency, model fluency, operational rigor. Example: General Legal (AI-native law firm; ex-Cooley/Fenwick + CaseText; shift work to cut cycle times).
+- Product: human is the interface to the customer; product scales humans non-linearly. Throughput/cycle time = product metrics; VARIANCE is the existential problem (inconsistency -> churn). If revenue scales linearly with humans, problem.
+- Sales: "early demand trap" (too many pilots -> stuck using humans); cap pilots; sell outcomes not seats/tokens; pricing per unit or outcome-based; avoid cost-plus and straight undercutting; price on value.
+- P&L: COGS = model + hosting + humans in loop; "AI operating leverage" = more product -> lower COGS. Traditional services top out ~30% margins; bet = 50%+ margins on markets 2–3x bigger than software. Judged on operating income early.
+- DON'T BUY: "You just can't acquire product-market fit." Legacy firms have different expectations on metrics, hiring, performance; AI on top doesn't change that. Only good reason to buy: regulatory moat fast (e.g. insurance licensing). "Building is almost always better than buying."
+- Thesis use: counter-position to Tenet (Part V says regulated + sticky -> roll up). Both agree regulation matters, disagree on the conclusion. Interview question: Ancóra (buy) vs Computis (build).
